@@ -114,5 +114,5 @@ print(plan)
 
 <img width="550" height="135" alt="Screenshot 2026-12-04 101302" src="https://github.com/user-attachments/assets/1b38c613-4f51-480c-8636-902ae09154fa" />
 
-# Please Prepare Solution or Definition For the method find_plan(initial_state, goal_state, actions)
-<h3>You Can use any of the searching Strategies for planning and executing a sequence of actions.<br> You can also look in to the Code given in the Repository.</h3>
+# Result:
+Therefore, the Classical Planning Algorithm has been implemented successfully.
